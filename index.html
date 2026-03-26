@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Let's Understand Each Other</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  background: linear-gradient(to bottom, #000000, #0f0f0f, #1a1a1a);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  overflow-y: auto; /* FIX SCROLL */
+}
+
+.container {
+  max-width: 700px;
+  padding: 20px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  border: none;
+  background: white;
+  color: black;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.fade {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden { display: none; }
+
+h2, p {
+  text-shadow: 0 0 8px rgba(255,255,255,0.15);
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  color: white;
+  font-size: 12px;
+  opacity: 0.7;
+  animation: floatUp 6s linear;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="https://www.dropbox.com/scl/fi/gvw3nlyxk3ng8wjuytj4e/My-Audio.mp3?rlkey=x1re55omokk2cg95lvv8fjjwr&st=a25m5m0n&dl=1" type="audio/mpeg">
+</audio>
+
+<!-- STEP 1 -->
+<div class="container fade" id="step1">
+  <h2>Let’s understand each other…</h2>
+  <p>not just judge.</p>
+  <button onclick="nextStep(2)">Continue</button>
+</div>
+
+<!-- STEP 2 -->
+<div class="container hidden fade" id="step2">
+  <p>
+    Maybe we both felt things…<br>
+    but never really said them properly.
+  </p>
+  <button onclick="nextStep(3)">Next</button>
+</div>
+
+<!-- STEP 3 -->
+<div class="container hidden fade" id="step3">
+  <p>
+    You had your reasons…<br>
+    I had mine too.
+  </p>
+  <button onclick="nextStep(4)">Next</button>
+</div>
+
+<!-- STEP 4 -->
+<div class="container hidden fade" id="step4">
+  <p>
+    And somewhere between all that…<br>
+    we stopped understanding…<br>
+    and started assuming.
+  </p>
+  <button onclick="nextStep(5)">Next</button>
+</div>
+
+<!-- STEP 5 -->
+<div class="container hidden fade" id="step5">
+  <p>
+    I don’t want us to be like that…
+  </p>
+  <button onclick="nextStep(6)">Next</button>
+</div>
+
+<!-- STEP 6 -->
+<div class="container hidden fade" id="step6">
+  <p>
+    I want to listen…<br>
+    I want to understand…<br>
+    I want us to feel safe with each other again.
+  </p>
+  <button onclick="nextStep(7)">Next</button>
+</div>
+
+<!-- STEP 7 -->
+<div class="container hidden fade" id="step7">
+  <h2>
+    Not perfect…<br>
+    just real.
+  </h2>
+  <button onclick="nextStep(8)">Tap if you feel the same…</button>
+</div>
+
+<!-- STEP 8 -->
+<div class="container hidden fade" id="step8">
+  <h2>What I felt…</h2>
+  <p>
+    I wasn't expecting that to be told by you…<br>
+    but I do overthink…<br><br>
+
+    I also want you to understand me…<br>
+    ha pata hai mera pyara sa bacha…<br>
+    tum jo bol rahi ho wo sahi hai…<br>
+    par meri baat bhi suno na wifeyyy…<br><br>
+
+    tumne bol toh diya…<br>
+    par usse mujhe bhi hurt hota hai…<br><br>
+
+    shayad tum bolo ki wo sab sach nahi tha…<br>
+    ya phir sach tha…<br>
+    par mera pyara sa bacha…<br>
+    shorry… meri hi galti thi…<br><br>
+
+    maine tumhe samjha hi nahi…<br>
+    aur tumhe laga ki tum mujhe sab batakar…<br>
+    mujhe samjha paogi ki tum kitna hurt ho…<br><br>
+
+    main tab nahi samajh paaya…<br>
+    par ab samajh aa raha hai…<br><br>
+
+    jab main sirf tumhare baare mein hi soch raha hoon…<br>
+    tab mujhe samajh aa raha hai…<br>
+    ki tumne kya feel kiya hoga…<br><br>
+
+    kash tum mujhe samajh pao…<br>
+    kash main tumhe poori tarah samajh paun…<br>
+    bas koi toh ho jo mujhe bhi samjhe…<br><br>
+
+    tum hurt hoti rahi…<br>
+    aur main tumhe galat samajhta raha…<br>
+    ki tum aise kyu bol rahi ho…<br><br>
+
+    us din… tum apne birthday pe itni hurt thi…<br>
+    aur main samajh hi nahi paaya…<br><br>
+
+    main bhi bohot pareshan tha…<br>
+    bas ye soch kar ki tum kaisi hogi…<br><br>
+
+    aur jab ye sab hua… tab jaake samajh aaya…<br>
+    ki tum kya kehna chahti thi…<br><br>
+
+    I’m really… really sorry… ❤️
+  </p>
+
+  <br><br>
+  <button onclick="nextStep(9)">Continue…</button>
+</div>
+
+<!-- STEP 9 -->
+<div class="container hidden fade" id="step9">
+  <h2>What you felt…</h2>
+  <p>
+    kash tum mujhe samajh pao…<br>
+    kash main tumhe poori tarah samajh pau…<br>
+    bas koi toh ho jo mujhe bhi samjhe…<br><br>
+
+    tum hurt hoti rahi…<br>
+    aur main tumhe galat samajhta raha…<br>
+    ki tum aise kyu bol rahi ho…<br><br>
+
+    us din… tum apne birthday pe itni hurt thi…<br>
+    aur main samajh hi nahi paaya…<br><br>
+
+    main bhi bohot pareshan tha…<br>
+    bas ye soch kar ki tum kaisi hogi…<br><br>
+
+    aur jab ye sab hua… tab jaake samajh aaya…<br>
+    ki tum kya kehna chahti thi…<br><br>
+
+    I’m really… really sorry… ❤️
+  </p>
+  <button onclick="restartFlow()">Start Again ❤️</button>
+</div>
+
+<script>
+let started = false;
+
+function nextStep(step) {
+  document.querySelectorAll('.container').forEach(c => c.classList.add('hidden'));
+  document.getElementById('step' + step).classList.remove('hidden');
+
+  if (!started) {
+    document.getElementById('music').play().catch(()=>{});
+    started = true;
+  }
+}
+
+function restartFlow() {
+  nextStep(1);
+}
+
+// floating hearts
+setInterval(() => {
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerText = '🤍';
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (10 + Math.random() * 20) + 'px';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+},500);
+</script>
+
+</body>
+</html>
